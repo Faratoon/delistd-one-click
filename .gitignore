@@ -1,0 +1,9 @@
+# build output
+*.exe
+windows/launcher/Delistd.exe
+Delistd.exe
+
+# local noise
+.DS_Store
+Thumbs.db
+*.log
